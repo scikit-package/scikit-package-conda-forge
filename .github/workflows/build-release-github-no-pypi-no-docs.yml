@@ -6,9 +6,12 @@ on:
     tags:
       - "*" # Trigger on all tags initially, but tag and release privilege are verified in _build-wheel-release-upload.yml
 
+permissions:
+  contents: write
+
 jobs:
   build-release:
-    uses: scikit-package/release-scripts/.github/workflows/_build-release-github-no-pypi-no-docs.yml@v0
+    uses: scikit-package/release-scripts/.github/workflows/_build-release-github-no-pypi-no-docs.yml@dd0bf42c4ea94735a526a5f4e5b6bdf247be83a9
     with:
       project: scikit-package-conda-forge
       c_extension: false

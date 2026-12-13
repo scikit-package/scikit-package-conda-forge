@@ -4,6 +4,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   tests-on-pr:
-    uses: scikit-package/release-scripts/.github/workflows/_tests-on-pr-no-codecov-no-headless.yml@v0
+    uses: scikit-package/release-scripts/.github/workflows/_tests-on-pr-no-codecov-no-headless.yml@dd0bf42c4ea94735a526a5f4e5b6bdf247be83a9
