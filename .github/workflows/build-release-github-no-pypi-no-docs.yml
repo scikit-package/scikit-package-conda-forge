@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   build-release:
-    uses: scikit-package/release-scripts/.github/workflows/_build-release-github-no-pypi-no-docs.yml@dd0bf42c4ea94735a526a5f4e5b6bdf247be83a9
+    uses: scikit-package/release-scripts/.github/workflows/_build-release-github-no-pypi-no-docs.yml@0.2.0
     with:
       project: scikit-package-conda-forge
       c_extension: false

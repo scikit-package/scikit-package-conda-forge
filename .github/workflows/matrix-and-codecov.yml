@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   matrix-coverage:
-    uses: scikit-package/release-scripts/.github/workflows/_matrix-and-codecov-on-merge-to-main.yml@dd0bf42c4ea94735a526a5f4e5b6bdf247be83a9
+    uses: scikit-package/release-scripts/.github/workflows/_matrix-and-codecov-on-merge-to-main.yml@0.2.0
     with:
       project: scikit-package-conda-forge
       c_extension: false

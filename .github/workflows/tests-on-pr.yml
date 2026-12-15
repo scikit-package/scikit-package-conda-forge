@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   tests-on-pr:
-    uses: scikit-package/release-scripts/.github/workflows/_tests-on-pr-no-codecov-no-headless.yml@dd0bf42c4ea94735a526a5f4e5b6bdf247be83a9
+    uses: scikit-package/release-scripts/.github/workflows/_tests-on-pr-no-codecov-no-headless.yml@0.2.0
